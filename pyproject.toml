@@ -1,0 +1,10 @@
+[project]
+name = "qpu-fleet-ops"
+version = "0.1.0"
+description = "Operational monitoring, first-level diagnosis and maintenance planning for a fleet of installed hardware systems"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "tabulate", "streamlit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
